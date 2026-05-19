@@ -40,6 +40,14 @@ is voted on and approved by the Apache ZooKeeper PMC:
 If you are going to compile with Java 1.8, you should use a
 recent release at u211 or above.
 
+## Running app.js
+
+The `app.js` file contains a function that prints the current date. To run it, make sure you have [Node.js](https://nodejs.org/) installed, then execute:
+
+```bash
+node app.js
+```
+
 # Contributing
 We always welcome new contributors to the project! See [How to Contribute](https://cwiki.apache.org/confluence/display/ZOOKEEPER/HowToContribute) for details on how to submit patch through pull request and our contribution workflow.
 
